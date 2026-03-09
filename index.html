@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Victor ISSAD - Developpeur Full-Stack Junior specialise en Java et technologies web. Portfolio BTS SIO SLAM.">
+    <meta name="keywords" content="developpeur, java, spring boot, full-stack, portfolio, BTS SIO SLAM, web development">
+    <meta name="author" content="Victor ISSAD">
+    <meta property="og:title" content="Victor ISSAD | Developpeur Full-Stack Junior">
+    <meta property="og:description" content="Portfolio BTS SIO SLAM - Epreuve E4 Bloc 1.">
+    <meta property="og:type" content="website">
+
+    <title>Victor ISSAD | Portfolio BTS SIO SLAM</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Skip to content -->
+    <a href="#about" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" aria-hidden="true"></div>
+
+    <!-- Floating Background Elements -->
+    <div class="bg-elements" aria-hidden="true">
+        <div class="bg-element bg-element--1"></div>
+        <div class="bg-element bg-element--2"></div>
+        <div class="bg-element bg-element--3"></div>
+        <div class="bg-element bg-element--4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Navigation principale">
+            <a href="index.html" class="nav__logo" aria-label="Victor ISSAD - Accueil">
+                <span class="nav__logo-text">&lt;V/&gt;</span>
+            </a>
+
+            <button class="nav__toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+            </button>
+
+            <ul class="nav__menu" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="index.html" class="nav__link nav__link--active" role="menuitem">Accueil</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="pages/presentation.html" class="nav__link" role="menuitem">Presentation</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="pages/annee1.html" class="nav__link" role="menuitem">1ere Annee</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="pages/annee2.html" class="nav__link" role="menuitem">2eme Annee</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="pages/tableau.html" class="nav__link nav__link--e4" role="menuitem">Tableau E4</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="pages/veille.html" class="nav__link" role="menuitem">Veille</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="pages/cv.html" class="nav__link" role="menuitem">CV</a>
+                </li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Changer le theme sombre/clair" title="Changer le theme">
+                <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main role="main">
+        <!-- Hero Section -->
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <p class="hero__greeting animate-fade-in">Bonjour, je suis</p>
+                <h1 id="hero-title" class="hero__name animate-fade-in">Victor ISSAD</h1>
+                <div class="hero__title-wrapper">
+                    <span class="hero__title-static">Je suis </span>
+                    <span class="hero__title-typed" aria-label="Developpeur Full-Stack Junior"></span>
+                    <span class="hero__cursor" aria-hidden="true">|</span>
+                </div>
+                <p class="hero__tagline animate-fade-in">
+                    BTS SIO option SLAM &mdash; <strong>3IFA</strong><br>
+                    Alternance chez <strong>MTB111 by Creative</strong> &mdash; Projet Structur'All
+                </p>
+                <div class="hero__cta animate-fade-in">
+                    <a href="pages/presentation.html" class="btn btn--primary">
+                        <span>Decouvrir mon parcours</span>
+                        <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="pages/tableau.html" class="btn btn--secondary">
+                        <span>Tableau E4</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero__scroll-indicator" aria-hidden="true">
+                <span class="hero__scroll-text">Scroll</span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section__title">
+                    <span class="section__title-number">01.</span>
+                    A propos
+                </h2>
+
+                <div class="about__content about__content--centered">
+                    <div class="about__text animate-on-scroll">
+                        <p class="about__bio">
+                            Developpeur junior passionne par la creation de solutions logicielles elegantes.
+                            Actuellement en 2e annee de <strong>BTS SIO SLAM</strong> a <strong>3IFA</strong>,
+                            je travaille en alternance chez <strong>MTB111 by Creative</strong> ou je releve
+                            des defis d'envergure dans la modernisation d'applications bancaires et d'assurance.
+                        </p>
+                        <p class="about__bio">
+                            Apres un Bac general et une L1 LEA (Anglais/Allemand/Russe), j'ai choisi de me
+                            reconvertir dans l'informatique. Je crois en un code propre, une architecture
+                            reflechie et un apprentissage continu.
+                        </p>
+
+                        <div class="about__facts">
+                            <div class="about__fact">
+                                <span class="about__fact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </span>
+                                <div class="about__fact-content">
+                                    <span class="about__fact-label">Localisation</span>
+                                    <span class="about__fact-value">France</span>
+                                </div>
+                            </div>
+                            <div class="about__fact">
+                                <span class="about__fact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 10 3 12 0v-5"></path></svg>
+                                </span>
+                                <div class="about__fact-content">
+                                    <span class="about__fact-label">Formation</span>
+                                    <span class="about__fact-value">BTS SIO SLAM &mdash; 3IFA</span>
+                                </div>
+                            </div>
+                            <div class="about__fact">
+                                <span class="about__fact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                                </span>
+                                <div class="about__fact-content">
+                                    <span class="about__fact-label">Langues</span>
+                                    <span class="about__fact-value">Francais, Anglais, Allemand</span>
+                                </div>
+                            </div>
+                            <div class="about__fact">
+                                <span class="about__fact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                                </span>
+                                <div class="about__fact-content">
+                                    <span class="about__fact-label">Statut</span>
+                                    <span class="about__fact-value">Alternant @ MTB111</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title" class="section__title">
+                    <span class="section__title-number">02.</span>
+                    Competences Techniques
+                </h2>
+
+                <div class="skills__grid">
+                    <!-- Backend -->
+                    <div class="skills__category animate-on-scroll">
+                        <div class="skills__category-header">
+                            <div class="skills__category-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <h3 class="skills__category-title">Backend</h3>
+                        </div>
+                        <div class="skills__tags">
+                            <span class="skills__tag">Java</span>
+                            <span class="skills__tag">Spring Boot</span>
+                            <span class="skills__tag">PHP</span>
+                            <span class="skills__tag">Laravel</span>
+                            <span class="skills__tag">REST APIs</span>
+                        </div>
+                    </div>
+
+                    <!-- Mobile -->
+                    <div class="skills__category animate-on-scroll">
+                        <div class="skills__category-header">
+                            <div class="skills__category-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                                </svg>
+                            </div>
+                            <h3 class="skills__category-title">Mobile</h3>
+                        </div>
+                        <div class="skills__tags">
+                            <span class="skills__tag">Android SDK</span>
+                            <span class="skills__tag">Java</span>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skills__category animate-on-scroll">
+                        <div class="skills__category-header">
+                            <div class="skills__category-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="skills__category-title">Frontend</h3>
+                        </div>
+                        <div class="skills__tags">
+                            <span class="skills__tag">HTML5</span>
+                            <span class="skills__tag">CSS3</span>
+                            <span class="skills__tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- Database -->
+                    <div class="skills__category animate-on-scroll">
+                        <div class="skills__category-header">
+                            <div class="skills__category-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                                </svg>
+                            </div>
+                            <h3 class="skills__category-title">Base de donnees</h3>
+                        </div>
+                        <div class="skills__tags">
+                            <span class="skills__tag">MySQL</span>
+                            <span class="skills__tag">MariaDB</span>
+                            <span class="skills__tag">SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skills__category animate-on-scroll">
+                        <div class="skills__category-header">
+                            <div class="skills__category-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="skills__category-title">Outils</h3>
+                        </div>
+                        <div class="skills__tags">
+                            <span class="skills__tag">Git</span>
+                            <span class="skills__tag">Maven</span>
+                            <span class="skills__tag">Apache POI</span>
+                            <span class="skills__tag">IntelliJ IDEA</span>
+                        </div>
+                    </div>
+
+                    <!-- Concepts -->
+                    <div class="skills__category animate-on-scroll">
+                        <div class="skills__category-header">
+                            <div class="skills__category-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="skills__category-title">Concepts</h3>
+                        </div>
+                        <div class="skills__tags">
+                            <span class="skills__tag">Architecture MVC</span>
+                            <span class="skills__tag">Tests fonctionnels</span>
+                            <span class="skills__tag">Modernisation Legacy</span>
+                            <span class="skills__tag">Agile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section" aria-labelledby="experience-title">
+            <div class="container">
+                <h2 id="experience-title" class="section__title">
+                    <span class="section__title-number">03.</span>
+                    Parcours
+                </h2>
+
+                <div class="timeline">
+                    <div class="timeline__line" aria-hidden="true"></div>
+
+                    <!-- Current: Apprenticeship -->
+                    <article class="timeline__item animate-on-scroll">
+                        <div class="timeline__marker timeline__marker--active" aria-hidden="true"></div>
+                        <div class="timeline__content">
+                            <div class="timeline__header">
+                                <span class="timeline__date">2023 - 2025</span>
+                                <span class="timeline__badge timeline__badge--current">En cours</span>
+                            </div>
+                            <h3 class="timeline__title">Developpeur en alternance</h3>
+                            <p class="timeline__company">MTB111 by Creative &mdash; Projet Structur'All</p>
+                            <p class="timeline__description">
+                                Modernisation d'applications bancaires et d'assurance d'entreprise.
+                                Refactoring de systemes legacy, implementation de solutions de logging
+                                et developpement d'outils de debogage avec Java et Spring Boot.
+                            </p>
+                            <div class="timeline__tags">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>Enterprise</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Education: BTS SIO SLAM -->
+                    <article class="timeline__item animate-on-scroll">
+                        <div class="timeline__marker" aria-hidden="true"></div>
+                        <div class="timeline__content">
+                            <div class="timeline__header">
+                                <span class="timeline__date">2023 - 2025</span>
+                                <span class="timeline__badge timeline__badge--education">Formation</span>
+                            </div>
+                            <h3 class="timeline__title">BTS SIO option SLAM</h3>
+                            <p class="timeline__company">3IFA &mdash; Services Informatiques aux Organisations</p>
+                            <p class="timeline__description">
+                                Programme complet couvrant le developpement logiciel, les bases de donnees,
+                                l'administration reseau et la gestion de projets informatiques. Specialisation
+                                en developpement d'applications avec frameworks modernes et bonnes pratiques.
+                            </p>
+                            <div class="timeline__tags">
+                                <span>Full-Stack</span>
+                                <span>Bases de donnees</span>
+                                <span>Gestion de projet</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Previous: L1 LEA -->
+                    <article class="timeline__item animate-on-scroll">
+                        <div class="timeline__marker" aria-hidden="true"></div>
+                        <div class="timeline__content">
+                            <div class="timeline__header">
+                                <span class="timeline__date">2022 - 2023</span>
+                                <span class="timeline__badge timeline__badge--education">Formation</span>
+                            </div>
+                            <h3 class="timeline__title">L1 LEA Anglais / Allemand / Russe</h3>
+                            <p class="timeline__company">Universite</p>
+                            <p class="timeline__description">
+                                Premiere annee de licence en Langues Etrangeres Appliquees.
+                                Cette experience m'a permis de developper mes competences linguistiques
+                                avant de me reorienter vers l'informatique.
+                            </p>
+                            <div class="timeline__tags">
+                                <span>Anglais</span>
+                                <span>Allemand</span>
+                                <span>Russe</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Bac -->
+                    <article class="timeline__item animate-on-scroll">
+                        <div class="timeline__marker" aria-hidden="true"></div>
+                        <div class="timeline__content">
+                            <div class="timeline__header">
+                                <span class="timeline__date">2022</span>
+                                <span class="timeline__badge timeline__badge--education">Diplome</span>
+                            </div>
+                            <h3 class="timeline__title">Baccalaureat General</h3>
+                            <p class="timeline__description">
+                                Obtention du baccalaureat general, socle de mon parcours academique.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section__title">
+                    <span class="section__title-number">04.</span>
+                    Contact
+                </h2>
+
+                <div class="contact__content">
+                    <div class="contact__text animate-on-scroll">
+                        <p class="contact__intro">
+                            Je suis actuellement ouvert aux nouvelles opportunites et aux projets stimulants.
+                            Que vous ayez une question, une idee de collaboration, ou simplement envie
+                            de dire bonjour, n'hesitez pas a me contacter !
+                        </p>
+
+                        <div class="contact__links">
+                            <a href="mailto:victor.issad@outlook.fr" class="contact__link" aria-label="Envoyer un email">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                <span>Email</span>
+                            </a>
+                            <a href="https://github.com/Victorissad" class="contact__link" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/victor-issad-38347b369" class="contact__link" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact__form animate-on-scroll" id="contact-form" aria-label="Formulaire de contact">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nom</label>
+                            <input type="text" id="name" name="name" class="form__input" required autocomplete="name" placeholder="Votre nom">
+                            <span class="form__border"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="email" class="form__label">Email</label>
+                            <input type="email" id="email" name="email" class="form__input" required autocomplete="email" placeholder="votre@email.com">
+                            <span class="form__border"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="message" class="form__label">Message</label>
+                            <textarea id="message" name="message" class="form__input form__textarea" required rows="5" placeholder="Votre message..."></textarea>
+                            <span class="form__border"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <span>Envoyer</span>
+                            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+
+                        <div class="form__status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__copyright">
+                    Portfolio BTS SIO SLAM &mdash; <strong>Victor ISSAD</strong> &copy; <span id="current-year">2025</span>
+                </p>
+                <nav class="footer__nav" aria-label="Navigation footer">
+                    <a href="index.html" class="footer__link">Accueil</a>
+                    <a href="pages/presentation.html" class="footer__link">Presentation</a>
+                    <a href="pages/annee1.html" class="footer__link">1ere Annee</a>
+                    <a href="pages/annee2.html" class="footer__link">2eme Annee</a>
+                    <a href="pages/tableau.html" class="footer__link">Tableau E4</a>
+                    <a href="pages/veille.html" class="footer__link">Veille</a>
+                    <a href="pages/cv.html" class="footer__link">CV</a>
+                </nav>
+                <div class="footer__social">
+                    <a href="https://github.com/Victorissad" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer__social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/victor-issad-38347b369" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer__social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

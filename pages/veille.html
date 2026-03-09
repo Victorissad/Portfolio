@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veille technologique - Le Live Coding Musical. Programmer de la musique en temps reel avec Sonic Pi.">
+    <meta name="keywords" content="veille technologique, live coding, Sonic Pi, musique, programmation, BTS SIO">
+    <meta name="author" content="Victor ISSAD">
+    <meta property="og:title" content="Veille Technologique | Victor ISSAD">
+    <meta property="og:description" content="Le Live Coding Musical - Programmer de la musique en temps reel.">
+    <meta property="og:type" content="website">
+
+    <title>Veille Technologique | Victor ISSAD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" aria-hidden="true"></div>
+
+    <div class="bg-elements" aria-hidden="true">
+        <div class="bg-element bg-element--1"></div>
+        <div class="bg-element bg-element--2"></div>
+        <div class="bg-element bg-element--3"></div>
+        <div class="bg-element bg-element--4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Navigation principale">
+            <a href="../index.html" class="nav__logo" aria-label="Victor ISSAD - Accueil">
+                <span class="nav__logo-text">&lt;V/&gt;</span>
+            </a>
+
+            <button class="nav__toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+            </button>
+
+            <ul class="nav__menu" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="../index.html" class="nav__link" role="menuitem">Accueil</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="presentation.html" class="nav__link" role="menuitem">Presentation</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="annee1.html" class="nav__link" role="menuitem">1ere Annee</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="annee2.html" class="nav__link" role="menuitem">2eme Annee</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="tableau.html" class="nav__link nav__link--e4" role="menuitem">Tableau E4</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="veille.html" class="nav__link nav__link--active" role="menuitem">Veille</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="cv.html" class="nav__link" role="menuitem">CV</a>
+                </li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Changer le theme sombre/clair" title="Changer le theme">
+                <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header__content">
+                    <h1 class="page-header__title">Veille Technologique</h1>
+                    <p class="page-header__subtitle">
+                        Le Live Coding Musical &mdash; Programmer de la musique en temps reel.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">01.</span>
+                    Introduction
+                </h2>
+
+                <div class="about__content about__content--centered animate-on-scroll">
+                    <p class="about__bio">
+                        Le <strong>Live Coding</strong> est une pratique artistique et technique qui consiste
+                        a ecrire du code informatique qui genere de la musique <strong>instantanement</strong>.
+                        Le programmeur ecrit et modifie son code en direct, et le son change en temps reel.
+                    </p>
+                    <p class="about__bio">
+                        Ne dans les <strong>annees 2000</strong>, ce mouvement se situe a la croisee de la
+                        programmation informatique et de la creation musicale. Il est aujourd'hui utilise dans
+                        des performances live, des festivals (notamment les <strong>Algoraves</strong>), et
+                        meme dans l'enseignement de la programmation.
+                    </p>
+                    <p class="about__bio">
+                        Ce sujet de veille m'interesse particulierement car il montre que le code peut etre
+                        un <strong>instrument de creation</strong>, pas seulement un outil technique.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Outils principaux -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">02.</span>
+                    Outils principaux
+                </h2>
+
+                <div class="veille-grid">
+                    <div class="veille-card animate-on-scroll">
+                        <div class="veille-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        </div>
+                        <h3 class="veille-card__title">Sonic Pi</h3>
+                        <p class="veille-card__text">
+                            L'outil le plus accessible pour debuter en live coding musical. Gratuit et
+                            multiplateforme, il a ete cree par <strong>Sam Aaron</strong> a l'Universite
+                            de Cambridge. Son langage est base sur Ruby.
+                        </p>
+                        <ul class="veille-card__list">
+                            <li>Gratuit et open source</li>
+                            <li>Utilise dans l'education (ecoles UK)</li>
+                            <li>Interface intuitive et documentation integree</li>
+                            <li>Synthetiseurs, samples et effets integres</li>
+                        </ul>
+                    </div>
+
+                    <div class="veille-card animate-on-scroll">
+                        <div class="veille-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                        </div>
+                        <h3 class="veille-card__title">TidalCycles</h3>
+                        <p class="veille-card__text">
+                            Outil plus avance permettant de creer des patterns musicaux complexes.
+                            Base sur le langage Haskell, il offre une grande expressivite pour
+                            la creation de rythmes et de motifs sonores.
+                        </p>
+                        <ul class="veille-card__list">
+                            <li>Patterns complexes et generatifs</li>
+                            <li>Base sur Haskell</li>
+                            <li>Communaute active d'artistes</li>
+                        </ul>
+                    </div>
+
+                    <div class="veille-card animate-on-scroll">
+                        <div class="veille-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h3 class="veille-card__title">Overtone & FoxDot</h3>
+                        <p class="veille-card__text">
+                            <strong>Overtone</strong> est un environnement Clojure pour la musique algorithmique.
+                            <strong>FoxDot</strong> est une alternative en Python, plus accessible pour les
+                            developpeurs familiers avec ce langage.
+                        </p>
+                        <ul class="veille-card__list">
+                            <li>Overtone : Clojure, puissant et flexible</li>
+                            <li>FoxDot : Python, accessible aux debutants</li>
+                            <li>Chacun a sa communaute et ses forces</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comment ca marche -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">03.</span>
+                    Comment ca marche (Sonic Pi)
+                </h2>
+
+                <div class="situation animate-on-scroll">
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Exemple de code basique</h4>
+                        <p class="situation__text">
+                            Voici un exemple de code Sonic Pi qui cree un beat simple. Le code s'execute
+                            en boucle et peut etre modifie en temps reel &mdash; la musique change instantanement !
+                        </p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__lang">Sonic Pi (Ruby)</span>
+                            </div>
+                            <pre class="code-block__content"><code>live_loop :beat do
+  sample :bd_haus
+  sleep 0.5
+end
+
+live_loop :melody do
+  use_synth :prophet
+  play scale(:e3, :minor_pentatonic).choose, release: 0.2
+  sleep 0.25
+end</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Le principe</h4>
+                        <ul class="situation__list">
+                            <li><strong>live_loop :</strong> Le code s'execute en boucle infinie, en temps reel</li>
+                            <li><strong>sample :</strong> Joue un echantillon sonore (ici un kick de musique house)</li>
+                            <li><strong>sleep :</strong> Attend un temps donne (en secondes) avant la prochaine note</li>
+                            <li><strong>use_synth :</strong> Selectionne un synthetiseur parmi ceux disponibles</li>
+                            <li><strong>play :</strong> Joue une note ou un accord avec le synthetiseur actif</li>
+                            <li><strong>Modification en direct :</strong> On modifie le code, on appuie sur "Run", et la musique change instantanement</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Applications et interets -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">04.</span>
+                    Applications et interets
+                </h2>
+
+                <div class="veille-grid">
+                    <div class="veille-card animate-on-scroll">
+                        <div class="veille-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 10 3 12 0v-5"></path></svg>
+                        </div>
+                        <h3 class="veille-card__title">Educatif</h3>
+                        <p class="veille-card__text">
+                            Apprendre la programmation de facon ludique et creative. Sonic Pi est utilise
+                            dans des ecoles au Royaume-Uni pour initier les eleves au code.
+                        </p>
+                    </div>
+
+                    <div class="veille-card animate-on-scroll">
+                        <div class="veille-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                        </div>
+                        <h3 class="veille-card__title">Artistique</h3>
+                        <p class="veille-card__text">
+                            Performances live devant un public, creation musicale experimentale. Les Algoraves
+                            sont des evenements ou les artistes programment de la musique en direct.
+                        </p>
+                    </div>
+
+                    <div class="veille-card animate-on-scroll">
+                        <div class="veille-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <h3 class="veille-card__title">Accessible</h3>
+                        <p class="veille-card__text">
+                            Entierement gratuit, pas besoin de connaissances musicales prealables.
+                            Le code devient un instrument de musique a part entiere.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sources de veille -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">05.</span>
+                    Sources de veille
+                </h2>
+
+                <div class="situation animate-on-scroll">
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Sites et communautes</h4>
+                        <ul class="situation__list">
+                            <li><strong>Site officiel Sonic Pi :</strong> sonic-pi.net &mdash; documentation, tutoriels, telechargement</li>
+                            <li><strong>Communaute Sonic Pi :</strong> in-thread.sonic-pi.net &mdash; forums de discussion et partage</li>
+                            <li><strong>TOPLAP :</strong> toplap.org &mdash; Organisation mondiale du live coding</li>
+                            <li><strong>GitHub :</strong> sonic-pi-net/sonic-pi &mdash; code source et contributions</li>
+                        </ul>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Contenus video</h4>
+                        <ul class="situation__list">
+                            <li><strong>YouTube :</strong> Tutoriels de Sam Aaron &mdash; createur de Sonic Pi</li>
+                            <li><strong>Conferences :</strong> Presentations TED et talks sur le live coding</li>
+                            <li><strong>Algoraves :</strong> Enregistrements de performances live</li>
+                        </ul>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Outils de veille utilises</h4>
+                        <ul class="situation__list">
+                            <li><strong>Google Alerts :</strong> Alertes configurees sur "live coding", "Sonic Pi", "algorave"</li>
+                            <li><strong>GitHub :</strong> Suivi des releases et des mises a jour de Sonic Pi</li>
+                            <li><strong>YouTube :</strong> Abonnement aux chaines de live coding</li>
+                            <li><strong>Reddit / Forums :</strong> Suivi des discussions communautaires</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Demo prevue -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">06.</span>
+                    Demo prevue pour l'oral
+                </h2>
+
+                <div class="situation animate-on-scroll">
+                    <div class="situation__section">
+                        <p class="situation__text">
+                            Lors de l'oral, je prevois de realiser une <strong>demonstration en direct</strong>
+                            de Sonic Pi devant le jury :
+                        </p>
+                        <ul class="situation__list">
+                            <li><strong>Ouverture de Sonic Pi :</strong> Presentation de l'interface et des fonctionnalites</li>
+                            <li><strong>Creation d'un beat en live :</strong> Ecriture de code qui genere un rythme de base</li>
+                            <li><strong>Modification en temps reel :</strong> Changement du code = changement du son instantane</li>
+                            <li><strong>Ajout de couches sonores :</strong> Melodie, effets, synthetiseurs en direct</li>
+                        </ul>
+                        <p class="situation__text" style="margin-top: var(--space-lg); color: var(--color-accent); font-weight: 500;">
+                            Cette demonstration illustre concretement comment le code peut devenir un
+                            outil de creation artistique en temps reel.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__copyright">
+                    Portfolio BTS SIO SLAM &mdash; <strong>Victor ISSAD</strong> &copy; <span id="current-year">2025</span>
+                </p>
+                <nav class="footer__nav" aria-label="Navigation footer">
+                    <a href="../index.html" class="footer__link">Accueil</a>
+                    <a href="presentation.html" class="footer__link">Presentation</a>
+                    <a href="annee1.html" class="footer__link">1ere Annee</a>
+                    <a href="annee2.html" class="footer__link">2eme Annee</a>
+                    <a href="tableau.html" class="footer__link">Tableau E4</a>
+                    <a href="veille.html" class="footer__link">Veille</a>
+                    <a href="cv.html" class="footer__link">CV</a>
+                </nav>
+                <div class="footer__social">
+                    <a href="https://github.com/Victorissad" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer__social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/victor-issad-38347b369" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer__social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

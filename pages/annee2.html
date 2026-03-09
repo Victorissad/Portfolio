@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Realisations 2eme annee BTS SIO SLAM - Victor ISSAD. Structur'All, RFTG, BAI Sandbox et plus.">
+    <meta name="keywords" content="BTS SIO, SLAM, 2eme annee, Java, Spring Boot, Laravel, Android, portfolio">
+    <meta name="author" content="Victor ISSAD">
+    <meta property="og:title" content="2eme Annee | Victor ISSAD - Portfolio BTS SIO SLAM">
+    <meta property="og:description" content="Projets professionnels et scolaires de deuxieme annee de BTS SIO SLAM.">
+    <meta property="og:type" content="website">
+
+    <title>2eme Annee | Victor ISSAD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" aria-hidden="true"></div>
+
+    <div class="bg-elements" aria-hidden="true">
+        <div class="bg-element bg-element--1"></div>
+        <div class="bg-element bg-element--2"></div>
+        <div class="bg-element bg-element--3"></div>
+        <div class="bg-element bg-element--4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Navigation principale">
+            <a href="../index.html" class="nav__logo" aria-label="Victor ISSAD - Accueil">
+                <span class="nav__logo-text">&lt;V/&gt;</span>
+            </a>
+
+            <button class="nav__toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+            </button>
+
+            <ul class="nav__menu" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="../index.html" class="nav__link" role="menuitem">Accueil</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="presentation.html" class="nav__link" role="menuitem">Presentation</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="annee1.html" class="nav__link" role="menuitem">1ere Annee</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="annee2.html" class="nav__link nav__link--active" role="menuitem">2eme Annee</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="tableau.html" class="nav__link nav__link--e4" role="menuitem">Tableau E4</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="veille.html" class="nav__link" role="menuitem">Veille</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="cv.html" class="nav__link" role="menuitem">CV</a>
+                </li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Changer le theme sombre/clair" title="Changer le theme">
+                <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header__content">
+                    <h1 class="page-header__title">Realisations 2eme Annee</h1>
+                    <p class="page-header__subtitle">
+                        Projets professionnels et scolaires realises durant ma deuxieme annee
+                        de BTS SIO SLAM (2024-2025).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section PRO -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">01.</span>
+                    Contexte Professionnel &mdash; MTB111 by Creative
+                </h2>
+
+                <!-- Mission 1: SAX-core Logging -->
+                <article class="situation animate-on-scroll">
+                    <div class="situation__header">
+                        <div class="situation__number">1</div>
+                        <h3 class="situation__title">Refactoring du systeme de logging SAX-core</h3>
+                    </div>
+
+                    <div class="situation__meta">
+                        <div class="situation__meta-item">
+                            <strong>Contexte :</strong> Entreprise (alternance)
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Periode :</strong> 2024-2025
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Lieu :</strong> MTB111 by Creative
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Problematique</h4>
+                        <p class="situation__text">
+                            Le code legacy du module SAX-core utilisait <code>System.err</code> pour
+                            l'ensemble de ses logs, rendant le systeme de journalisation non maintenable
+                            et difficilement exploitable. Les messages d'erreur se melangeaient avec les
+                            sorties standards, sans aucune categorisation ni horodatage.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Solution implementee</h4>
+                        <p class="situation__text">
+                            Remplacement systematique de tous les appels <code>System.err</code> par le
+                            systeme de logging centralise <strong>SAXLogger</strong> dans l'ensemble du
+                            module. Cette refactorisation a permis d'obtenir une meilleure tracabilite,
+                            des logs centralises et une maintenance grandement facilitee.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Technologies utilisees</h4>
+                        <div class="project-card-v2__tech">
+                            <span class="project-card-v2__tech-tag">Java</span>
+                            <span class="project-card-v2__tech-tag">SAX Parsing</span>
+                            <span class="project-card-v2__tech-tag">Maven</span>
+                            <span class="project-card-v2__tech-tag">Git</span>
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Competences couvertes</h4>
+                        <ul class="situation__list">
+                            <li><strong>C1 &mdash; Gerer le patrimoine informatique :</strong> Documentation et mise a jour du systeme de logging, gestion de la configuration avec Git et Maven.</li>
+                            <li><strong>C4 &mdash; Travailler en mode projet :</strong> Planification du refactoring en iterations, reporting de l'avancement, coordination avec l'equipe.</li>
+                            <li><strong>C5 &mdash; Mettre a disposition un service :</strong> Deploiement du module refactore, validation en environnement de test, documentation technique.</li>
+                        </ul>
+                        <div class="situation__competences">
+                            <span class="competence-badge">C1 - Patrimoine</span>
+                            <span class="competence-badge">C4 - Mode projet</span>
+                            <span class="competence-badge">C5 - Mise a dispo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mission 2: ClassOriginFinder -->
+                <article class="situation animate-on-scroll">
+                    <div class="situation__header">
+                        <div class="situation__number">2</div>
+                        <h3 class="situation__title">ClassOriginFinder &mdash; Analyse des generics Java</h3>
+                    </div>
+
+                    <div class="situation__meta">
+                        <div class="situation__meta-item">
+                            <strong>Contexte :</strong> Entreprise (alternance)
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Periode :</strong> 2024-2025
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Lieu :</strong> MTB111 by Creative
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Problematique</h4>
+                        <p class="situation__text">
+                            Dans un projet Java complexe utilisant fortement les generics, il etait
+                            difficile d'identifier l'origine exacte des classes et de comprendre les
+                            hierarchies de types. L'equipe avait besoin d'un outil pour faciliter
+                            le debogage et l'analyse du code.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Solution implementee</h4>
+                        <p class="situation__text">
+                            Developpement d'un utilitaire Java permettant d'analyser les generics
+                            et de tracer l'origine des classes dans la hierarchie de types. L'outil
+                            utilise l'API Reflection de Java pour explorer les relations d'heritage
+                            et les parametres generiques.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Technologies utilisees</h4>
+                        <div class="project-card-v2__tech">
+                            <span class="project-card-v2__tech-tag">Java</span>
+                            <span class="project-card-v2__tech-tag">Reflection API</span>
+                            <span class="project-card-v2__tech-tag">Generics</span>
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Competences couvertes</h4>
+                        <ul class="situation__list">
+                            <li><strong>C1 &mdash; Gerer le patrimoine informatique :</strong> Analyse et documentation de la structure du code existant, identification des composants et de leurs relations.</li>
+                            <li><strong>C2 &mdash; Repondre aux incidents :</strong> Reponse a un besoin identifie par l'equipe, creation d'un outil pour faciliter le debogage et l'analyse.</li>
+                            <li><strong>C5 &mdash; Mettre a disposition un service :</strong> Mise a disposition de l'outil pour l'ensemble de l'equipe de developpement.</li>
+                        </ul>
+                        <div class="situation__competences">
+                            <span class="competence-badge">C1 - Patrimoine</span>
+                            <span class="competence-badge">C2 - Incidents</span>
+                            <span class="competence-badge">C5 - Mise a dispo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mission 3: Excel Comparator -->
+                <article class="situation animate-on-scroll">
+                    <div class="situation__header">
+                        <div class="situation__number">3</div>
+                        <h3 class="situation__title">Comparateur de fichiers Excel</h3>
+                    </div>
+
+                    <div class="situation__meta">
+                        <div class="situation__meta-item">
+                            <strong>Contexte :</strong> Entreprise (alternance)
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Periode :</strong> 2024-2025
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Lieu :</strong> MTB111 by Creative
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Problematique</h4>
+                        <p class="situation__text">
+                            Lors des migrations de donnees entre l'ancien et le nouveau systeme, il
+                            etait necessaire de valider que les donnees avaient ete correctement
+                            transferees. La verification manuelle de fichiers Excel volumineux etait
+                            fastidieuse et sujette aux erreurs.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Solution implementee</h4>
+                        <ul class="situation__list">
+                            <li><strong>Comparaison automatisee :</strong> Outil de comparaison cellule par cellule de deux fichiers Excel</li>
+                            <li><strong>Detection des differences :</strong> Identification precise des cellules divergentes entre les deux fichiers</li>
+                            <li><strong>Generation de rapports :</strong> Creation de rapports d'ecarts detailles pour faciliter la correction</li>
+                            <li><strong>Integration entreprise :</strong> Integration avec les workflows de validation de donnees existants</li>
+                        </ul>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Technologies utilisees</h4>
+                        <div class="project-card-v2__tech">
+                            <span class="project-card-v2__tech-tag">Java</span>
+                            <span class="project-card-v2__tech-tag">Apache POI</span>
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Competences couvertes</h4>
+                        <ul class="situation__list">
+                            <li><strong>C1 &mdash; Gerer le patrimoine informatique :</strong> Validation de l'integrite des donnees lors de la migration, documentation des processus de controle.</li>
+                            <li><strong>C2 &mdash; Repondre aux incidents :</strong> Reponse a un besoin critique de validation des donnees migrees, detection des anomalies.</li>
+                            <li><strong>C5 &mdash; Mettre a disposition un service :</strong> Livraison de l'outil de comparaison a l'equipe, formation a son utilisation.</li>
+                        </ul>
+                        <div class="situation__competences">
+                            <span class="competence-badge">C1 - Patrimoine</span>
+                            <span class="competence-badge">C2 - Incidents</span>
+                            <span class="competence-badge">C5 - Mise a dispo</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section SCOLAIRE -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">
+                    <span class="section__title-number">02.</span>
+                    Contexte Scolaire &mdash; 3IFA
+                </h2>
+
+                <!-- RFTG -->
+                <article class="situation animate-on-scroll">
+                    <div class="situation__header">
+                        <div class="situation__number">4</div>
+                        <h3 class="situation__title">RFTG &mdash; Systeme de location de DVD</h3>
+                    </div>
+
+                    <div class="situation__meta">
+                        <div class="situation__meta-item">
+                            <strong>Contexte :</strong> Academique (BTS SIO)
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Periode :</strong> 2024-2025
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Lieu :</strong> 3IFA
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Description du contexte</h4>
+                        <p class="situation__text">
+                            RFTG (Rental Film To Go) est un ecosysteme complet de gestion de location
+                            de DVD, compose de plusieurs composants interconnectes. Ce projet full-stack
+                            m'a permis de developper une vision globale du developpement, de la
+                            conception de la base de donnees jusqu'au deploiement de l'application mobile.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Architecture multi-composants</h4>
+                        <ul class="situation__list">
+                            <li><strong>Luigi (Android) :</strong> Application mobile en Java &mdash; interface utilisateur pour les clients, consultation du catalogue, reservations, communication REST avec le backend</li>
+                            <li><strong>Toad (Spring Boot) :</strong> API REST &mdash; endpoints CRUD pour la gestion des locations, logique metier, authentification</li>
+                            <li><strong>Peach (MySQL) :</strong> Base de donnees relationnelle &mdash; modelisation des donnees (films, clients, locations), schema optimise</li>
+                            <li><strong>Mario (Laravel) :</strong> Application web &mdash; interface d'administration, gestion du catalogue et des utilisateurs</li>
+                        </ul>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Technologies utilisees</h4>
+                        <div class="project-card-v2__tech">
+                            <span class="project-card-v2__tech-tag">Android (Java)</span>
+                            <span class="project-card-v2__tech-tag">Spring Boot</span>
+                            <span class="project-card-v2__tech-tag">Laravel (PHP)</span>
+                            <span class="project-card-v2__tech-tag">MySQL</span>
+                            <span class="project-card-v2__tech-tag">SQLite</span>
+                            <span class="project-card-v2__tech-tag">REST API</span>
+                            <span class="project-card-v2__tech-tag">Git</span>
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Competences couvertes</h4>
+                        <ul class="situation__list">
+                            <li><strong>C4 &mdash; Travailler en mode projet :</strong> Organisation du projet en composants distincts, gestion du versioning avec Git, collaboration en equipe, planification des livrables.</li>
+                            <li><strong>C5 &mdash; Mettre a disposition un service :</strong> Deploiement de l'ecosysteme complet, tests fonctionnels, documentation technique et utilisateur pour chaque composant.</li>
+                        </ul>
+                        <div class="situation__competences">
+                            <span class="competence-badge">C4 - Mode projet</span>
+                            <span class="competence-badge">C5 - Mise a dispo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BAI Sandbox -->
+                <article class="situation animate-on-scroll">
+                    <div class="situation__header">
+                        <div class="situation__number">5</div>
+                        <h3 class="situation__title">BAI Sandbox &mdash; Securisation d'application Laravel</h3>
+                    </div>
+
+                    <div class="situation__meta">
+                        <div class="situation__meta-item">
+                            <strong>Contexte :</strong> Academique (BTS SIO)
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Periode :</strong> 2024-2025
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Lieu :</strong> 3IFA
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Description du contexte</h4>
+                        <p class="situation__text">
+                            Projet de securisation d'une application Laravel volontairement vulnerable.
+                            L'objectif etait d'identifier et de corriger les failles de securite presentes
+                            dans l'application, en lien direct avec les competences acquises en
+                            cybersecurite durant la premiere annee.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Failles traitees</h4>
+                        <ul class="situation__list">
+                            <li><strong>Injection SQL :</strong> Identification et correction des requetes vulnerables aux injections</li>
+                            <li><strong>XSS (Cross-Site Scripting) :</strong> Sanitisation des entrees utilisateur et echappement des sorties</li>
+                            <li><strong>CSRF (Cross-Site Request Forgery) :</strong> Implementation de tokens de verification</li>
+                            <li><strong>Authentification faible :</strong> Renforcement du systeme d'authentification et de gestion des sessions</li>
+                        </ul>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Technologies utilisees</h4>
+                        <div class="project-card-v2__tech">
+                            <span class="project-card-v2__tech-tag">PHP</span>
+                            <span class="project-card-v2__tech-tag">Laravel</span>
+                            <span class="project-card-v2__tech-tag">MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Competences couvertes</h4>
+                        <ul class="situation__list">
+                            <li><strong>C1 &mdash; Gerer le patrimoine informatique :</strong> Audit de securite de l'application, identification des composants vulnerables.</li>
+                            <li><strong>C2 &mdash; Repondre aux incidents :</strong> Detection des failles, implementation des correctifs, tests de validation des corrections.</li>
+                            <li><strong>C6 &mdash; Organiser son developpement professionnel :</strong> Approfondissement des connaissances en securite applicative, lien avec la cybersecurite de 1ere annee.</li>
+                        </ul>
+                        <div class="situation__competences">
+                            <span class="competence-badge">C1 - Patrimoine</span>
+                            <span class="competence-badge">C2 - Incidents</span>
+                            <span class="competence-badge">C6 - Dev. pro</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Site E-commerce -->
+                <article class="situation animate-on-scroll">
+                    <div class="situation__header">
+                        <div class="situation__number">6</div>
+                        <h3 class="situation__title">Site E-commerce &mdash; Projet Anglais</h3>
+                    </div>
+
+                    <div class="situation__meta">
+                        <div class="situation__meta-item">
+                            <strong>Contexte :</strong> Academique (BTS SIO)
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Periode :</strong> 2024-2025
+                        </div>
+                        <div class="situation__meta-item">
+                            <strong>Lieu :</strong> 3IFA
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Description du contexte</h4>
+                        <p class="situation__text">
+                            Creation d'un site e-commerce dans le cadre du cours d'anglais. Ce projet
+                            a permis de combiner les competences en developpement web avec la pratique
+                            de l'anglais technique, en creant une interface utilisateur complete pour
+                            une boutique en ligne.
+                        </p>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Technologies utilisees</h4>
+                        <div class="project-card-v2__tech">
+                            <span class="project-card-v2__tech-tag">HTML</span>
+                            <span class="project-card-v2__tech-tag">CSS</span>
+                            <span class="project-card-v2__tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="situation__section">
+                        <h4 class="situation__section-title">Competences couvertes</h4>
+                        <ul class="situation__list">
+                            <li><strong>C3 &mdash; Developper la presence en ligne :</strong> Conception et developpement d'un site web accessible, mise en ligne d'une vitrine e-commerce.</li>
+                            <li><strong>C4 &mdash; Travailler en mode projet :</strong> Gestion du projet de bout en bout, respect des delais et des specifications.</li>
+                        </ul>
+                        <div class="situation__competences">
+                            <span class="competence-badge">C3 - Presence en ligne</span>
+                            <span class="competence-badge">C4 - Mode projet</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__copyright">
+                    Portfolio BTS SIO SLAM &mdash; <strong>Victor ISSAD</strong> &copy; <span id="current-year">2025</span>
+                </p>
+                <nav class="footer__nav" aria-label="Navigation footer">
+                    <a href="../index.html" class="footer__link">Accueil</a>
+                    <a href="presentation.html" class="footer__link">Presentation</a>
+                    <a href="annee1.html" class="footer__link">1ere Annee</a>
+                    <a href="annee2.html" class="footer__link">2eme Annee</a>
+                    <a href="tableau.html" class="footer__link">Tableau E4</a>
+                    <a href="veille.html" class="footer__link">Veille</a>
+                    <a href="cv.html" class="footer__link">CV</a>
+                </nav>
+                <div class="footer__social">
+                    <a href="https://github.com/Victorissad" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer__social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/victor-issad-38347b369" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer__social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
